@@ -1,0 +1,13 @@
+# Environments
+myenv/
+Library/
+micromamba.exe
+micromamba.tar.bz2
+.venv/
+venv/
+__pycache__/
+
+# Datasets
+*.csv
+*.zip
+combined_data.csv/
